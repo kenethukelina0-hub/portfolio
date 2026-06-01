@@ -1,0 +1,109 @@
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    background-color:  black;
+    display: flex;
+    gap: 10.5em;
+    justify-content: space-between;
+    font-size: 20px;
+    padding: 3em;
+}
+nav ul{
+    display: flex;
+    background-color: rgb(56, 55, 55);
+    gap: 3em;
+    border-radius: 20px;
+    list-style: none;
+    padding: 15px;
+    box-shadow: 1px 0.9px 2px gold;
+}
+nav ul a{
+    text-decoration: none;
+    color:whitesmoke;
+}
+nav li{
+    color: whitesmoke;
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav li a:hover{
+    padding: 15px;
+    color: whitesmoke;
+}
+nav li a{
+    transition: 1.5s;
+}
+body{
+    background-color: black;
+}
+
+.okay{
+    height: 50px;
+    padding:15px;
+    margin-left: 60px;
+    background-color: gray;
+    box-shadow: 1px 0.9px 2px gold;
+    color: white;
+    border-radius: 35px;
+}
+.ok{
+    padding:13px;
+    margin-right: 40px;
+    box-shadow: 1px 0.9px 2px gold;
+    border-radius: 10px;
+    background-color: gray;
+    height: 50px;
+}
+.ok:hover{
+    color: whitesmoke;
+    border-radius: 10px;
+}
+.app h1{
+    text-align: center;
+    color: white;
+    text-shadow:1px 5px 6px gold;
+    font-size: 4em;
+    margin-top: 2em;
+    animation: bang 5s ease-in-out infinite;
+}
+@keyframes bang{
+0%{
+    transform: translate(0);
+}
+25%{
+    transform: translateX(-20px)
+}
+50%{
+    transform: translateY(-20%);
+}
+100%{
+    transform: translateX(0);
+}
+}
+.app h1:hover{
+    text-shadow: 2px 3px red;
+    transform: scale(1.3) rotate(8deg);
+}
+.app p{
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+    margin-top: 1em;
+    font-size: 3em;
+}
+.me{
+    width: 450px;
+    color: gold;
+    box-shadow:1px 5px 6px red;
+}
+.me1{
+    width: 1000px;
+    color: gold;
+    box-shadow:1px 5px 6px red;
+
+}

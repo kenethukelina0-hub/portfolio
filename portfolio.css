@@ -1,0 +1,483 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color:  black;
+    display: flex;
+    gap: 10.5em;
+    justify-content: space-between;
+    font-size: 20px;
+    padding: 3em;
+    position: sticky;
+    top: 0;
+    z-index: 100px;
+    /* animation: jnr 3s infinite alternate; */
+}
+@keyframes jnr{
+    0%{
+        transform: translateY(0);
+    }
+    25%{
+        transform: translate(500px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+nav ul{
+    display: flex;
+    background-color: rgb(56, 55, 55);
+    gap: 3em;
+    border-radius: 20px;
+    list-style: none;
+    padding: 10px;
+    box-shadow: 1px 0.9px 2px gold;
+}
+nav ul a{
+    text-decoration: none;
+    color:whitesmoke;
+}
+nav li{
+    color: whitesmoke;
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav li a:hover{
+    padding: 15px;
+    color: whitesmoke;
+}
+nav li a{
+    transition: 1.5s;
+}
+.okay{
+    padding:15px;
+    margin-left: 60px;
+    background-color: gray;
+    box-shadow: 1px 0.9px 2px gold;
+    color: white;
+    border-radius: 35px;
+}
+.ok{
+    padding:13px;
+    margin-right: 40px;
+    box-shadow: 1px 0.9px 2px gold;
+    border-radius: 10px;
+    background-color: g ray;
+}
+.ok:hover{
+    color: whitesmoke;
+    border-radius: 10px;
+}
+body{
+    background-color: black;
+}
+.mike h4 {
+    text-transform: uppercase;
+    font-size:15px;
+    display: flex;
+    margin-left: 8em;
+    color: whitesmoke;
+    margin-top: 5em;
+}
+.mike h1{
+    margin-left: 3.6em;
+    color: whitesmoke;
+    text-transform: uppercase;
+}
+.mike p{
+    font-size: 18px;
+    color: whitesmoke;
+    margin-left: 6.3em;
+}
+.cvc{
+    background-color: gray;
+    padding: 20px;
+    box-shadow: 1px 0.9px 2px gold;
+    margin-top: 25px;
+    border-radius: 10px;
+    margin-left: 8.1em;
+}
+.cvc:hover{
+    color: whitesmoke;
+}
+.sharp{
+    margin-left: 6em;
+    margin-top: 20px;
+    width: 150px;
+}
+.mike{
+    display: flex;
+    gap: 45em;
+    margin-top: 10em;
+}
+.mono h1{
+    text-align: center;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    margin-top: 3em;
+    margin-left: 5em;
+    padding: 15px;
+    width: 12%;
+    margin: auto;
+    border-radius: 10px;
+    color: whitesmoke;
+    animation:  boyee 5s infinite;
+}
+@keyframes boyee{
+    0%{
+        background-color: red;
+    }
+    25%{
+        background-color: gold;
+    }
+    50%{
+        background-color: gray;
+    }
+}
+.mono h4{
+    color: whitesmoke;
+    text-align: center;
+    margin-left: 4em;
+    margin-top: 1em;
+    margin-bottom: 2em;
+    font-size: 1.3em;
+    text-transform: capitalize;
+}
+.hh{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.end h3{
+    font-size: 40px;
+    text-align: start;
+    text-transform: capitalize;
+}
+.end{
+    display: block;
+    background-color: rgba(44,42,42,0.822);
+    padding: 10px;
+    margin-left: 40px;
+    border-radius: 20px;
+    box-shadow: 2px 4px white;
+    color: white;
+}
+.end:hover{
+    background-color: gold;
+    color: red;
+}
+.end{
+    transition: 1s;
+}
+.end p{
+    margin-top: 10px;
+    font-size: 22px;
+}
+.eee button:hover{
+    background-color: red;
+    color: gold;
+}
+.eee button{
+    border: none;
+    padding: 20px;
+    padding-left: 6em;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: whitesmoke;
+    box-shadow: 1px 0.9px 2px gold;
+    padding-right: 6em;
+    font-size:19px;
+    text-transform: uppercase;
+    background-color: rgb(27, 26, 26);
+    margin-top: 20px;   
+}
+
+.man2 h3{
+    font-size: 40px;
+    text-align: start;
+    text-transform: capitalize;
+}
+
+.man2 p{
+    margin-top: 10px;
+    font-size: 22px;
+}
+.man2{
+   display: block;
+    background-color: rgba(44,42,42,0.822);
+    padding: 20px;
+    margin-left: 40px;
+    border-radius: 20px;
+    box-shadow: 2px 4px white;
+    color: white;
+}
+.man2 button{
+    border: none;
+    padding: 20px;
+    padding-left: 6em;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: whitesmoke;
+    box-shadow: 1px 0.9px 2px gold;
+    padding-right: 6em;
+    font-size:19px;
+    text-transform: uppercase;
+    background-color: rgb(27, 26, 26);
+    margin-top: 20px;   
+}
+.man2:hover{
+    background-color: gold;
+    color: red;
+}
+.man{
+    transition: 1s;
+}
+.man2 button:hover{
+    background-color: red;
+    color: gold;
+}
+.make2 h3{
+    font-size: 40px;
+    text-align: start;
+    text-transform: capitalize;
+}
+
+.make2 p{
+    margin-top: 10px;
+    font-size: 22px;
+}
+.make2{
+    display: block;
+    background-color: rgba(44,42,42,0.822);
+    padding: 20px;
+    margin-left: 40px;
+    border-radius: 20px;
+    box-shadow: 2px 4px white;
+    color: white;
+}
+.make2 button{
+    border: none;
+    padding: 20px;
+    padding-left: 6em;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: whitesmoke;
+    box-shadow: 1px 0.9px 2px gold;
+    padding-right: 6em;
+    font-size:19px;
+    text-transform: uppercase;
+    background-color: rgb(27, 26, 26);
+    margin-top: 20px;   
+}
+.make2:hover{
+    background-color: gold;
+    color: red;
+}
+.make2{
+    transition: 1s;
+}
+.make2 button:hover{
+    background-color: red;
+    color: gold;
+}
+.made2 h3{
+    font-size: 35px;
+    text-align: start;
+    text-transform: capitalize;
+}
+
+.made2 p{
+    margin-top: 10px;
+    font-size: 22px;
+}
+.made2{
+    padding: 20px;
+    background-color: rgba(44,42,42,0.822);
+    color: whitesmoke;
+    margin-left: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 4px white;
+
+}
+.made2 button{
+    border: none;
+    padding: 20px;
+    padding-left: 6em;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: whitesmoke;
+    box-shadow: 1px 0.9px 2px gold;
+    padding-right: 6em;
+    font-size:19px;
+    text-transform: uppercase;
+    background-color: rgb(27, 26, 26);
+    margin-top: 20px;
+       
+}
+.made2:hover{
+    background-color: gold;
+    color: red;
+}
+.made2{
+    transition: 1s;
+}
+.made2 button:hover{
+    background-color: red;
+    color: gold;
+}
+.app h1{
+    text-align: center;
+    color: white;
+    text-shadow: 4px 2px gold;
+    font-size: 3.5em;
+    margin-top: 2em;
+}
+.app p{
+    text-align: center;
+    color: white;
+    margin-top: 1em;
+    font-size: 1.5em;
+    text-transform: lowercase;
+}
+.read h3{
+    text-align: center;
+    color: white;
+    margin-top: 2em;
+    font-size: 2.3em;
+}
+.ogo {
+    display: flex;
+    color: white;
+    background-color: rgb(48, 46, 46);
+    margin-top: 3em;
+    width: 15em;
+    font-size: large;
+    height: 50px;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+.ogo h6{
+    background-color: white;
+    color: black;
+    margin: 10px;
+    border-radius: 20px;
+    width: 30px;
+    text-align: center;
+    height: 30px;
+    padding-top: 7px;
+}
+.logo{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+.ogo p{
+    padding-top: 14px;
+}
+.mi{
+    color: white;
+    display: flex;
+    gap: 1px;
+    justify-content: space-around;
+}
+.mi h3{
+    text-align: center;
+    font-size: 25px;
+}
+.mi h5{
+    text-transform: capitalize;
+    margin: 20px;
+}
+.skil h2{
+    text-align: center;
+    color: white;
+    text-transform: capitalize;
+    font-size: 5em;
+    margin-top: 3em;
+    text-shadow: 4px 2px gold;
+}
+.skil p{
+    color: white;
+    margin-top: 1em;
+    text-align: center;
+    text-transform: capitalize;
+    text-shadow: 2px 4px red;
+    font-size: 1.2em;
+    font-family: sans-serif;
+}
+.en2{
+    display: flex;
+    justify-content: space-around;
+    margin: 3em;
+    background-color: rgb(48, 46, 46);
+    border-radius: 10px;
+    height: 210px;
+    margin-left: 12em;
+    width: 1300px;
+}
+.mend h3{
+    text-align: center;
+    color: white;
+    font-size: 3em;
+    text-transform: capitalize;
+}
+.mend button{
+    padding: 20px;
+    background-color: rgb(48, 46, 46);
+    border-radius: 10px;
+    box-shadow: 1px 0.9px 2px gold;
+    color: white;
+    margin-top: 3px;
+    font-size: 1.5em;
+    text-transform: capitalize;
+}
+.luku h3{
+    text-align: center;
+    color: white;
+    font-size: 3em;
+    text-transform: capitalize;
+}
+.luku button{
+    padding: 20px;
+    background-color: rgb(48, 46, 46);
+    border-radius: 10px;
+    box-shadow: 1px 0.9px 2px gold;
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.5em;
+    margin-top: 3px;
+}
+
+.oku h3{
+    text-align: center;
+    color: white;
+    font-size: 3em;
+    text-transform: capitalize;
+}
+.oku button{
+    padding: 20px;
+    margin-top: 3px;
+    text-transform: capitalize;
+    background-color: rgb(48, 46, 46);
+    border-radius: 10px;
+    box-shadow: 1px 0.9px 2px gold;
+    color: white;
+    font-size: 1.5em;
+}
+.mend button:hover{
+    background-color: gold;
+    color: red;
+}
+.luku button:hover{
+    background-color: gold;
+    color: red;
+}
+.oku button:hover{
+    background-color: gold;
+    color: red;
+}
